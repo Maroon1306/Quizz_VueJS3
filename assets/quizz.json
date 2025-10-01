@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Quelle directive permet de lier un événement à une fonction dans Vue 3 ?",
+    "choices": ["v-on", "@", "v-event", ":event"],
+    "answer": "v-on"
+  },
+  {
+    "question": "Quel hook est appelé avant que le composant soit monté ?",
+    "choices": ["onBeforeMount", "onMounted", "onBeforeUpdate", "onUpdated"],
+    "answer": "onBeforeMount"
+  },
+  {
+    "question": "Quelle fonction permet de définir des propriétés calculées réactives ?",
+    "choices": ["computed()", "watch()", "ref()", "reactive()"],
+    "answer": "computed()"
+  },
+  {
+    "question": "Comment créer un composant global dans Vue 3 ?",
+    "choices": ["app.component('Nom', Component)", "Vue.component('Nom', Component)", "component('Nom', Component)", "defineComponent('Nom', Component)"],
+    "answer": "app.component('Nom', Component)"
+  },
+  {
+    "question": "Quelle directive permet d’écouter les entrées utilisateur dans un formulaire ?",
+    "choices": ["v-model", "v-bind", "v-on", "v-input"],
+    "answer": "v-model"
+  },
+  {
+    "question": "Quel hook est utilisé pour nettoyer un composant avant sa destruction ?",
+    "choices": ["onBeforeUnmount", "onUnmounted", "onCleanup", "onDestroyed"],
+    "answer": "onBeforeUnmount"
+  },
+  {
+    "question": "Quelle syntaxe permet de passer une prop à un composant enfant ?",
+    "choices": ["<Child :propName='value' />", "<Child propName='value' />", "<Child v-bind='value' />", "<Child v-prop='value' />"],
+    "answer": "<Child :propName='value' />"
+  },
+  {
+    "question": "Quel hook est appelé après chaque mise à jour du DOM ?",
+    "choices": ["onUpdated", "onMounted", "onBeforeUpdate", "onChange"],
+    "answer": "onUpdated"
+  },
+  {
+    "question": "Quelle fonction permet de surveiller une variable réactive pour déclencher une action ?",
+    "choices": ["watch()", "watchEffect()", "computed()", "observe()"],
+    "answer": "watch()"
+  },
+  {
+    "question": "Comment utiliser un composant dans un autre composant ?",
+    "choices": ["Importer et déclarer dans components", "Appeler directement par nom", "Créer une instance avec new", "Utiliser include()"],
+    "answer": "Importer et déclarer dans components"
+  },
+  {
+    "question": "Quelle directive permet de conditionner l’affichage mais laisse l’élément dans le DOM ?",
+    "choices": ["v-show", "v-if", "v-visible", "v-toggle"],
+    "answer": "v-show"
+  },
+  {
+    "question": "Quel hook permet d’exécuter du code automatiquement quand une variable change ?",
+    "choices": ["watchEffect()", "watch()", "computed()", "ref()"],
+    "answer": "watchEffect()"
+  },
+  {
+    "question": "Quelle directive est utilisée pour afficher une liste avec un index ?",
+    "choices": ["v-for='(item, index) in list'", "v-loop='index, item'", "v-repeat='item in list'", "v-map='list'"],
+    "answer": "v-for='(item, index) in list'"
+  },
+  {
+    "question": "Comment créer un projet Vue 3 avec Vue CLI ?",
+    "choices": ["vue create nom-projet", "npm create vue", "npx vue init", "vue new nom-projet"],
+    "answer": "vue create nom-projet"
+  },
+  {
+    "question": "Quelle directive lie dynamiquement une classe CSS à un élément ?",
+    "choices": ["v-bind:class", ":class", "class", "v-class"], 
+    "answer": "v-bind:class"
+  },
+  {
+    "question": "Quel hook permet de réagir lorsque le composant est monté et que le DOM est prêt ?",
+    "choices": ["onMounted", "onBeforeMount", "onUpdated", "onCreated"],
+    "answer": "onMounted"
+  },
+  {
+    "question": "Comment définir un composant local dans Vue 3 ?",
+    "choices": ["components: { MyComp }", "import MyComp", "use(MyComp)", "register(MyComp)"],
+    "answer": "components: { MyComp }"
+  },
+  {
+    "question": "Comment réagir automatiquement à un changement d’état sans écrire watch ?",
+    "choices": ["watchEffect()", "computed()", "ref()", "reactive()"],
+    "answer": "watchEffect()"
+  },
+  {
+    "question": "Quelle méthode Vue Router permet de naviguer vers une autre route ?",
+    "choices": ["router.push('/home')", "navigate('/home')", "router.go('/home')", "route('/home')"],
+    "answer": "router.push('/home')"
+  },
+  {
+    "question": "Quelle propriété permet de déclarer qu’une prop est obligatoire et de quel type ?",
+    "choices": ["props: { name: { type: String, required: true } }", "props: ['name']", "props: { name: true }", "props: { name: String }"],
+    "answer": "props: { name: { type: String, required: true } }"
+  }
+]
