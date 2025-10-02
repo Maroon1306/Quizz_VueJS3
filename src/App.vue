@@ -7,21 +7,23 @@ import quizz from "../assets/quizz.json"
 
 const page = ref<"start" | "quiz" | "result">("start")
 const score = ref(0)
+const userResults = ref<any[]>([]) // 🔥 ajouté
 let selectedQuestions = ref([])
 
 // Fonction pour lancer le quiz
 function startQuiz() {
-  // Mélanger les questions et prendre 10
   selectedQuestions.value = [...quizz]
     .sort(() => Math.random() - 0.5)
     .slice(0, 10)
   score.value = 0
+  userResults.value = []
   page.value = "quiz"
 }
 
-// Quand le quiz est fini
-function finishQuiz(finalScore: number) {
-  score.value = finalScore
+// Quand le quiz est fini → 🔥 modifié
+function finishQuiz(payload: { score: number; results: any[] }) {
+  score.value = payload.score
+  userResults.value = payload.results
   page.value = "result"
 }
 
@@ -40,7 +42,12 @@ function restart() {
         :questions="selectedQuestions"
         @finished="finishQuiz"
       />
-      <Result v-if="page === 'result'" :score="score" @restart="restart" />
+      <Result
+        v-if="page === 'result'"
+        :score="score"
+        :results="userResults"
+        @restart="restart"
+      />
     </div>
   </div>
 </template>

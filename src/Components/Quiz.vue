@@ -56,16 +56,27 @@ function prevQuestion() {
   }
 }
 
-// Terminer
+// Terminer → 🔥 CHANGÉ
 function finishQuiz() {
   score.value = 0
+  const results: any[] = []
+
   props.questions.forEach((q: any, index: number) => {
-    if (answers.value[index] === q.answer) {
-      score.value++
-    }
+    const userAnswer = answers.value[index]
+    const isCorrect = userAnswer === q.answer
+    if (isCorrect) score.value++
+
+    results.push({
+      question: q.question,
+      choices: q.choices,
+      correctAnswer: q.answer,
+      userAnswer,
+      isCorrect
+    })
   })
+
   if (interval) clearInterval(interval)
-  emit("finished", score.value)
+  emit("finished", { score: score.value, results })
 }
 
 // Reset complet (quand on clique "Re-essayer")
@@ -83,6 +94,7 @@ onMounted(() => {
   resetTimer()
 })
 </script>
+
 
 <template>
   <div class="flex flex-col">
